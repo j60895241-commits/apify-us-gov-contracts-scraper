@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US Federal Contracts & Grants Output",
+  "properties": {
+    "opportunities": {
+      "type": "string",
+      "title": "Extracted Federal Opportunities Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

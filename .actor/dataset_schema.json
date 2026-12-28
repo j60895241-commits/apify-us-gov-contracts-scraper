@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Opportunities Overview",
+      "transformation": {
+        "fields": [
+          "source",
+          "solicitationNumber",
+          "title",
+          "agency",
+          "responseDeadline",
+          "opportunityUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "source": { "label": "Source", "format": "text" },
+          "solicitationNumber": { "label": "Number", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "agency": { "label": "Agency", "format": "text" },
+          "responseDeadline": { "label": "Deadline", "format": "text" },
+          "opportunityUrl": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}
