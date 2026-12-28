@@ -24,6 +24,7 @@ async function fetchSamOpportunities({ keyword = '', maxItems = 50, activeOnly =
     });
     if (keyword.trim()) {
       params.set('q', keyword.trim());
+      params.set('qMode', 'ALL');
     }
 
     const url = `https://sam.gov/api/prod/sgs/v1/search/?${params.toString()}`;
@@ -116,8 +117,8 @@ async function run() {
   const isLocal = process.argv.includes('--local');
   if (isLocal) {
     const [sam, grants] = await Promise.all([
-      fetchSamOpportunities({ keyword: 'artificial intelligence', maxItems: 3, activeOnly: true }),
-      fetchGrantsOpportunities({ keyword: 'artificial intelligence', maxItems: 3, activeOnly: true }),
+      fetchSamOpportunities({ keyword: 'cloud', maxItems: 3, activeOnly: true }),
+      fetchGrantsOpportunities({ keyword: 'cloud', maxItems: 3, activeOnly: true }),
     ]);
     console.log(JSON.stringify({ samCount: sam.length, grantsCount: grants.length, sample: [...sam.slice(0, 2), ...grants.slice(0, 2)] }, null, 2));
     return;
