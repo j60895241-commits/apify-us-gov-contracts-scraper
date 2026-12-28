@@ -30,8 +30,9 @@ async function fetchSamOpportunities({ keyword = '', maxItems = 50, activeOnly =
     const url = `https://sam.gov/api/prod/sgs/v1/search/?${params.toString()}`;
     const res = await fetch(url, {
       headers: {
-        'User-Agent': 'Mozilla/5.0 (compatible; ApifyGovConScraper/1.0)',
-        Accept: 'application/json',
+        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+        Accept: 'application/json, text/plain, */*',
+        Referer: 'https://sam.gov/search/',
       },
     });
     if (!res.ok) break;
