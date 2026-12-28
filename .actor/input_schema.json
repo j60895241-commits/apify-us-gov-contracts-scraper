@@ -7,18 +7,16 @@
       "title": "Data Sources",
       "type": "array",
       "description": "Choose which official US federal databases to query: 'sam' (SAM.gov Contract Opportunities) and/or 'grants' (Grants.gov Federal Grants).",
-      "items": {
-        "type": "string",
-        "enum": ["sam", "grants"]
-      },
-      "default": ["sam", "grants"]
+      "editor": "stringList",
+      "default": ["sam", "grants"],
+      "prefill": ["sam", "grants"]
     },
     "keyword": {
       "title": "Search Keyword (optional)",
       "type": "string",
-      "description": "Filter opportunities by keyword (e.g. 'cybersecurity', 'artificial intelligence', 'cloud', 'construction', 'solar'). Leave empty to fetch latest active opportunities.",
+      "description": "Filter opportunities by keyword (e.g. 'cloud', 'cybersecurity', 'artificial intelligence', 'construction'). Leave empty for latest active opportunities.",
       "editor": "textfield",
-      "prefill": "artificial intelligence"
+      "prefill": "cloud"
     },
     "maxItemsPerSource": {
       "title": "Max Items Per Source",
