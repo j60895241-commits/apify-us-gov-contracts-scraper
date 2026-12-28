@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "us-gov-contracts-grants-scraper",
+  "title": "US Federal Contracts (SAM.gov) & Grants.gov Live Scraper (MCP Ready)",
+  "description": "Fast, zero-browser Apify Actor for GovCon teams and AI agents. Extracts live US federal contract solicitations from SAM.gov and federal grant opportunities from Grants.gov with keyword, NAICS code, deadline, and agency filtering.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile"
+}

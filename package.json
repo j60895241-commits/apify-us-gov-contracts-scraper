@@ -1,0 +1,13 @@
+{
+  "name": "apify-us-gov-contracts-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP-ready Apify Actor extracting live US Federal Contracts (SAM.gov) and Federal Grants (Grants.gov).",
+  "scripts": {
+    "start": "node src/main.js",
+    "test:local": "node src/main.js --local"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}
